@@ -1,0 +1,16 @@
+buket-umkm/
+│
+├── css/
+│   └── style.css          # Untuk custom CSS tambahan
+├── js/
+│   └── script.js          # Untuk interaksi JavaScript
+├── assets/                # Tempat menyimpan gambar produk buket
+│   ├── logo.png
+│   ├── buket1.jpg
+│   └── buket2.jpg
+│
+├── index.html             # Beranda
+├── tentang.html           # Tentang Kami
+├── katalog.html           # Katalog Produk
+├── bayar.html             # Cara Pembayaran / Form
+└── kontak.html            # Kontak & Lokasi
